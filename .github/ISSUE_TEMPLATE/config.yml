@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 官方网站与产品说明 (www.motuan.ai)
+    url: https://www.motuan.ai/product
+    about: 查看墨团核心场景、下载安装包与 SHA-256 校验说明
+  - name: 数据边界与无残留卸载说明
+    url: https://www.motuan.ai/privacy
+    about: 了解本地 0700 目录主权、密码库引用与离线审计链

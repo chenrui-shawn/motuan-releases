@@ -1,0 +1,23 @@
+name: 功能建议与跨系统支持 / Feature & Platform Request
+description: 提交功能改进建议，或登记 Windows / Linux / Intel Mac 桌面端支持需求
+title: "[Feature] "
+labels: ["enhancement", "triage:motuan-space"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 目标系统平台 / Target Platform
+      options:
+        - macOS (Apple Silicon)
+        - Windows (x64 / ARM64)
+        - Linux Desktop (x64 / ARM64)
+        - macOS (Intel x86_64)
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你的真实使用场景与痛点 / Workflow & Use Case
+      placeholder: "描述你希望墨团帮你接手或核对什么类型的项目（如跨天代码开发、方案对账、多机协同等）..."
+    validations:
+      required: true

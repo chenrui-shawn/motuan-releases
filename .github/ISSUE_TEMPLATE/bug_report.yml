@@ -1,0 +1,32 @@
+name: 问题反馈 / Bug Report
+description: 反馈墨团客户端在使用、跨 AI 交接、本地核对或安装启动中的问题（由墨团空间自动巡检分诊）
+title: "[Bug] "
+labels: ["bug", "triage:motuan-space"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请勿在正文中粘贴任何明文 API 密钥、密码或私有项目敏感数据。墨团空间后台会自动只读分诊并由维护者人工裁决。
+  - type: input
+    id: version
+    attributes:
+      label: 墨团版本与系统环境 / Version & OS
+      placeholder: "例如：v2.0.109 · macOS 15.2 (M3 Max)"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤与现象 / Steps & Behavior
+      placeholder: |
+        1. 打开项目目录...
+        2. 执行操作...
+        3. 实际看到的报错或现象...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 / Expected Behavior
+    validations:
+      required: false
